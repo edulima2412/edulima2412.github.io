@@ -1,551 +1,210 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+<!doctype html>
+<html lang="pt-BR">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Minha Biografia</title>
-    <link rel="stylesheet" href="./assets/css/style.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080b12" />
+    <meta
+      name="description"
+      content="Eduardo Rocha — arquiteto de software e entusiasta de tecnologia. Arquitetura, sistemas distribuídos, cloud e desenvolvimento de software."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Eduardo Rocha — Software Architect" />
+    <meta
+      property="og:description"
+      content="Transformando ideias complexas em soluções tecnológicas escaláveis."
+    />
+    <meta property="og:url" content="https://edulima2412.github.io/" />
+    <meta
+      property="og:image"
+      content="https://edulima2412.github.io/assets/img/perfil.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Eduardo Rocha — Software Architect" />
+    <meta
+      name="twitter:description"
+      content="Arquitetura de software, cloud e desenvolvimento com curiosidade de quem gosta de entender como tudo funciona."
+    />
+    <title>Eduardo Rocha — Software Architect & Technology Enthusiast</title>
+    <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script defer src="script.js"></script>
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script defer src="./assets/js/main.js"></script>
   </head>
   <body>
-    <nav>
-      <div class="profile-container">
-        <img
-          class="profile-img"
-          src="./assets/img/perfil.png"
-          alt="Foto de Perfil"
-        />
-        <p class="name">Eduardo Lima</p>
-      </div>
-      <ul>
-        <li><a href="#bio">Bio</a></li>
-        <li><a href="#experiencia">Experiência</a></li>
-        <li><a href="#habilidades">Habilidades</a></li>
-        <li><a href="#educacao">Educação</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
-    <main>
-      <section id="bio">
-        <h2>Bio</h2>
-        <p id="bio-text">
-          <!-- O conteúdo será atualizado pelo JavaScript -->
-        </p>
-      </section>
-      <section id="experiencia">
-        <h2>Experiência</h2>
-        <div class="experiencia-conteudo">
-          <div class="experiencia-item">
-            <h3>Conexia Educação</h3>
-            <span class="cargo">Especialista</span>
-            <span class="periodo">Jul/24 – Atual</span>
-            <ul>
-              <li>
-                Desenvolvedor Sênior e Tech Lead, liderando a integração com
-                diversos parceiros educacionais, migração de serviços e
-                reestruturação de APIs.
-              </li>
-            </ul>
-          </div>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="ambient ambient--cyan" aria-hidden="true"></div>
+    <div class="ambient ambient--purple" aria-hidden="true"></div>
 
-          <div class="experiencia-item">
-            <h3>Compass UOL</h3>
-            <span class="cargo">Engenheiro de Software</span>
-            <span class="periodo">Jun/21 – Jun/24</span>
-            <ul>
-              <li>
-                Liderança técnica no desenvolvimento e manutenção do aplicativo
-                da Pague Menos.
-              </li>
-              <li>
-                Tecnologias: .NET (3.1/5), Amazon AWS (CloudFormation, Aurora,
-                API Gateway), Docker/Kubernetes, Azure DevOps/Git.
-              </li>
-              <li>
-                Atuei como Desenvolvedor Sênior e Tech Lead na Conexia,
-                liderando a integração com produtos Google e educacionais,
-                internacionalização, migração de serviços e reestruturação de
-                APIs.
-              </li>
-              <li>
-                Tecnologias utilizadas: .NET (2.2/3.1/5/6), Identity Server,
-                JWT, OAuth2, microserviços, Dapper/Entity Framework, RESTful,
-                Hangfire, MQTT, CQRS, Docker/Kubernetes, Amazon AWS, Google
-                Cloud Platform, SQL Server/MariaDB, Scrum/Jira, Bitbucket/Git.
-              </li>
-            </ul>
-          </div>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Eduardo Rocha — início">
+        <span class="brand-mark" aria-hidden="true">er<span>.</span></span>
+        <span class="brand-name">Eduardo Rocha</span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Abrir menu de navegação"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a class="nav-link is-active" href="#inicio">Início</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#experiencia">Experiência</a>
+        <a class="nav-link" href="#stack">Stack</a>
+        <a class="nav-link" href="#projetos">Projetos</a>
+        <a class="nav-link" href="#github">GitHub</a>
+        <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-          <div class="experiencia-item">
-            <h3>Indra</h3>
-            <span class="cargo">Engenheiro de Software</span>
-            <span class="periodo">Abr/21 – Jun/21</span>
-            <ul>
-              <li>
-                Atuação no tratamento de vulnerabilidades de sistemas web.
-              </li>
-              <li>
-                Tecnologias utilizadas: .NET Framework 4.5, PLSQL (Oracle),
-                Angular 7, MVC e TFS, com metodologia Scrum.
-              </li>
-            </ul>
-          </div>
-
-          <div class="experiencia-item">
-            <h3>Farmácias Pague Menos</h3>
-            <span class="cargo">Programador Pleno .NET</span>
-            <span class="periodo">Jun/19 – Abr/21</span>
-            <ul>
-              <li>
-                Liderança técnica em automação de processos, utilizando IBM BPM
-                e Pentaho Data Integration.
-              </li>
-              <li>
-                Desenvolvimento de Web APIs com .NET Core e .NET Framework.
-              </li>
-              <li>
-                Experiência com bancos de dados SQL Server, PostgreSQL e DB2.
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="habilidades">
-        <h2>Habilidades</h2>
-
-        <div class="skills-category">
-          <h3>Linguagens | Bancos de Dados</h3>
-          <div class="skills-container">
-            <div class="skill">
-              <label for="csharp">C#</label>
-              <progress id="csharp" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="node">Node</label>
-              <progress id="node" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="dotnet">.NET</label>
-              <progress id="dotnet" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="dotnet-core">.NET core</label>
-              <progress id="dotdotnet-corenet" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="clojure">Clojure</label>
-              <progress id="clojure" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="python">Python</label>
-              <progress id="python" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="mysql">MySQL</label>
-              <progress id="mysql" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="sql">SQL Server</label>
-              <progress id="sql" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="postgres">Postgres</label>
-              <progress id="postgres" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="db2">DB2</label>
-              <progress id="db2" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="mongo">MongoDB</label>
-              <progress id="mongo" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="redis">Redis</label>
-              <progress id="redis" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="html">HTML</label>
-              <progress id="html" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="css">CSS</label>
-              <progress id="css" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="javascript">Javascript</label>
-              <progress id="javascript" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="powershell">Powershell</label>
-              <progress id="powershell" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="uml">UML</label>
-              <progress id="uml" value="3" max="3"></progress>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-category">
-          <h3>Bibliotecas | Frameworks</h3>
-          <div class="skills-container">
-            <div class="skill">
-              <label for="react">React</label>
-              <progress id="react" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="angular">Angular</label>
-              <progress id="angular" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="jquery">JQuery</label>
-              <progress id="jquery" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="bootstrap">Bootstrap</label>
-              <progress id="bootstrap" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="scrum">Scrum</label>
-              <progress id="scrum" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="kanban">Kanban</label>
-              <progress id="kanban" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="rabbitmq">RabbitMQ</label>
-              <progress id="rabbitmq" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="kafka">Apache Kafka</label>
-              <progress id="kafka" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="graylog">Graylog</label>
-              <progress id="graylog" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="xunit">XUnit</label>
-              <progress id="xunit" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="entity-framework">Entity Framework</label>
-              <progress id="entity-framework" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="dapper">Dapper</label>
-              <progress id="dapper" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="cqrs">CQRS</label>
-              <progress id="cqrs" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="design-partner">Design Partner</label>
-              <progress id="design-partner" value="2" max="3"></progress>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-category">
-          <h3>Idioma</h3>
-          <div class="skills-container">
-            <div class="skill">
-              <label for="portugues">Português</label>
-              <progress id="portugues" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="ingles">Inglês</label>
-              <progress id="ingles" value="1" max="3"></progress>
-            </div>
-          </div>
-        </div>
-
-        <div class="skills-category">
-          <h3>Outros</h3>
-          <div class="skills-container">
-            <div class="skill">
-              <label for="postman">Postman</label>
-              <progress id="postman" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="documentacao">Documentação</label>
-              <progress id="documentacao" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="swagger">Swagger</label>
-              <progress id="swagger" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="solid">SOLID</label>
-              <progress id="solid" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="oidc">OpenIDConnect (OIDC)</label>
-              <progress id="oidc" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="oauth2">OAuth2</label>
-              <progress id="oauth2" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="saml">SAML</label>
-              <progress id="saml" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="git">Git</label>
-              <progress id="git" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="docker">Docker</label>
-              <progress id="docker" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="linux">Linux</label>
-              <progress id="linux" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="windows">Windows</label>
-              <progress id="windows" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="rest">Rest</label>
-              <progress id="rest" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="ibm-bpm">IBM BPM</label>
-              <progress id="ibm-bpm" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="jira">Jira</label>
-              <progress id="jira" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="bitbucket">Bitbucket</label>
-              <progress id="bitbucket" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="heroku">Heroku</label>
-              <progress id="heroku" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="github">Github</label>
-              <progress id="github" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="datadog">Datadog</label>
-              <progress id="datadog" value="2" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="elasticsearch">Elasticsearch</label>
-              <progress id="elasticsearch" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="kubernetes">Kubernetes</label>
-              <progress id="kubernetes" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="arquitetura">Arquitetura de software</label>
-              <progress id="arquitetura" value="1" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="lideranca">Liderança</label>
-              <progress id="lideranca" value="3" max="3"></progress>
-            </div>
-            <div class="skill">
-              <label for="comunicacao">Comunicação</label>
-              <progress id="comunicacao" value="3" max="3"></progress>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="educacao">
-        <h2>Educação</h2>
-        <div class="educacao-conteudo">
-          <p>
-            Sou graduado em Tecnólogo em Análise e Desenvolvimento de Sistemas
-            pela <strong>FAC - Faculdade Cearense</strong>, Fortaleza/CE.
-            Durante a minha formação, tive a oportunidade de aprender diversos
-            conceitos essenciais para o mundo da tecnologia, proporcionando uma
-            base sólida para minha carreira como desenvolvedor.
+    <main id="conteudo">
+      <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> OLÁ, EU SOU <span class="eyebrow-divider">/</span> SOFTWARE ARCHITECT <span class="eyebrow-divider">/</span> TECH ENTHUSIAST</p>
+          <h1 id="hero-title">Eduardo<br /><span class="hero-name">Rocha<span class="accent">.</span></span></h1>
+          <p class="hero-role">Software Architect <span>|</span> Technology Enthusiast</p>
+          <p class="hero-description">
+            Transformando ideias complexas em soluções tecnológicas escaláveis.
+            Gosto de arquitetura bem pensada, sistemas distribuídos e de descobrir
+            como a tecnologia pode resolver problemas de verdade.
           </p>
-          <h3>Cursos</h3>
-          <div class="cursos">
-            <div class="coluna">
-              <ul>
-                <li>Iniciando com ASP.NET Core</li>
-                <li>Dominando o ASP.NET MVC Core</li>
-                <li>REST com ASP.NET Core WebAPI</li>
-                <li>Introdução ao Entity Framework Core</li>
-                <li>Fundamentos de Arquitetura de Software</li>
-                <li>Desenvolvimento SPA com Angular</li>
-                <li>.NET 5 & .NET Core 3.1 Web API & Entity Framework</li>
-                <li>Curso React + Redux: Fundamentos</li>
-                <li>Modelando Domínios Ricos C#</li>
-                <li>
-                  Arquitetura de Microsserviços do 0 com ASP.NET, .NET 6 e C#
-                </li>
-              </ul>
-            </div>
-            <div class="coluna">
-              <ul>
-                <li>Clojure: programação funcional</li>
-                <li>Clojure: coleções no dia a dia</li>
-                <li>Desenvolvimento Web</li>
-                <li>PHP7</li>
-                <li>C# Básico a Avançado</li>
-                <li>Modelagem de Dados</li>
-                <li>TOTVS - Gestão Empresarial com ERP</li>
-                <li>
-                  Transformação de Processos Organizacionais BPM na Prática
-                </li>
-                <li>Fundamentos do Git e Azure DevOps</li>
-                <li>
-                  NETCore 3.1NET5.0 - C# API - Arquitetura com DDD na PRÁTICA
-                </li>
-              </ul>
-            </div>
+          <div class="hero-tags" aria-label="Áreas de interesse">
+            <span>Arquitetura</span><span>Sistemas distribuídos</span><span>Cloud</span><span>Desenvolvimento</span>
           </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/edulima2412" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6s-1.2-.4-3.8 1.4a13.1 13.1 0 0 0-6.9 0C5.4 1.1 4.2 1.5 4.2 1.5a4.8 4.8 0 0 0-.1 3.6 5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.1 6.4 6.1 6.7a3.4 3.4 0 0 0-.9 2.7V22" /></svg>
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-quiet" href="https://www.linkedin.com/in/edulima2412" target="_blank" rel="noopener noreferrer">
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <a class="scroll-cue" href="#sobre"><span class="scroll-line"></span> ROLE PARA EXPLORAR</a>
         </div>
 
-        <h3>Certificações</h3>
-        <ul class="certificacoes">
-          <li>AWS Certified Cloud Practitioner</li>
-          <li>AWS Partner Accreditation (Technical)</li>
-          <li>AWS Partner Cloud Economics Accreditation</li>
-          <li>AI-Assisted Certified Professional</li>
-          <li>Fundamentos na Lei Geral de Proteção de Dados - LGPD</li>
-          <li>Scrum Foundation Professional Certificate</li>
-          <li>DevOps Essentials Professional Certificate</li>
-          <li>Scrum Fundamentals Certified</li>
-        </ul>
+        <div class="hero-visual reveal" aria-label="Ilustração de um painel de arquitetura digital">
+          <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+          <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+          <div class="visual-core" aria-hidden="true"><span>{</span><i>∑</i><span>}</span></div>
+          <div class="float-label float-label--top"><span class="mini-dot"></span> SYSTEMS ONLINE</div>
+          <div class="float-label float-label--side"><span>01</span> DESIGN<br />FOR SCALE</div>
+          <div class="architecture-panel glass-panel">
+            <div class="panel-top"><span class="panel-dots"><i></i><i></i><i></i></span><span>architecture.map</span><span class="panel-live">LIVE</span></div>
+            <div class="diagram">
+              <div class="diagram-node node-client"><span class="node-icon">◈</span><b>CLIENT</b><small>web / mobile</small></div>
+              <div class="diagram-arrow arrow-a" aria-hidden="true">·······›</div>
+              <div class="diagram-node node-api"><span class="node-icon">⌘</span><b>API GATEWAY</b><small>secure · resilient</small></div>
+              <div class="diagram-arrow arrow-b" aria-hidden="true">·······›</div>
+              <div class="diagram-node node-services"><span class="node-icon">▦</span><b>SERVICES</b><small>distributed</small></div>
+              <div class="diagram-node node-data"><span class="node-icon">◉</span><b>DATA</b><small>events · cache</small></div>
+              <div class="diagram-line line-data" aria-hidden="true"></div>
+            </div>
+            <div class="panel-footer"><span><i></i> scalable by design</span><span>v. 2.0.24</span></div>
+          </div>
+          <div class="code-chip chip-one" aria-hidden="true"><span>01</span> clean architecture</div>
+          <div class="code-chip chip-two" aria-hidden="true"><span>02</span> cloud native <b>✳</b></div>
+          <div class="visual-caption"><span class="caption-mark">✳</span> curiosity<br />drives the system</div>
+        </div>
+        <div class="hero-index" aria-hidden="true"><span>01</span><i></i> 08</div>
       </section>
 
-      <section id="contato">
-        <h2>Contato</h2>
-        <div class="contact-content">
-          <div class="social-icons">
-            <a
-              href="https://www.linkedin.com/in/edulima2412"
-              target="_blank"
-              class="social-icon"
-            >
-              <i class="fab fa-linkedin"></i>
-              <!-- Ícone LinkedIn -->
-            </a>
-            <a
-              href="https://github.com/edulima2412"
-              target="_blank"
-              class="social-icon"
-            >
-              <i class="fab fa-github"></i>
-              <!-- Ícone GitHub -->
-            </a>
-            <a
-              href="https://x.com/edulima2412"
-              target="_blank"
-              class="social-icon"
-            >
-              <i class="fab fa-x"></i>
-              <!-- Ícone Twitter -->
-            </a>
-            <a
-              href="https://www.instagram.com/eduardolima25"
-              target="_blank"
-              class="social-icon"
-            >
-              <i class="fab fa-instagram"></i>
-              <!-- Ícone Instagram -->
-            </a>
-            <a
-              href="https://www.facebook.com/Haazack"
-              target="_blank"
-              class="social-icon"
-            >
-              <i class="fab fa-facebook"></i>
-              <!-- Ícone Facebook -->
-            </a>
-            <a
-              href="mailto:edulima2412@gmail.com"
-              target="_blank"
-              class="social-icon"
-            >
-              <i class="fas fa-envelope"></i>
-              <!-- Ícone Email -->
-            </a>
-          </div>
-          <a
-            href="https://drive.google.com/file/d/1y5fLyaKVbUmudt1RUeKFhKmdaf-jA5RP/view?usp=drive_link"
-            target="_blank"
-            class="cv-download"
-          >
-            <i class="fas fa-download"></i> Download do CV
-            <!-- Ícone Download -->
-          </a>
+      <section class="content-section section-shell" id="sobre" aria-labelledby="sobre-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span>01</span> UM POUCO SOBRE MIM</p>
+          <h2 id="sobre-title">Curioso por natureza.<br /><span class="muted-heading">Arquiteto por escolha.</span></h2>
         </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="large-copy">Gosto de entender o sistema inteiro — do primeiro requisito até o último log em produção.</p>
+            <p>Minha trajetória começou no desenvolvimento backend e cresceu junto com a vontade de construir software que seja fácil de evoluir, confiável em escala e útil para quem está do outro lado da tela. São mais de 7 anos de experiência no ecossistema .NET, em contextos e desafios diferentes.</p>
+            <p>Hoje, meu foco está em arquitetura de sistemas, integração entre serviços e decisões técnicas que equilibram simplicidade, segurança e operação. Fora do código, jogos e tecnologia continuam alimentando a curiosidade. 🎮</p>
+            <a class="text-link" href="#experiencia">Conheça minha trajetória <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="focus-grid reveal" aria-label="Áreas de atuação">
+            <article class="focus-card"><span class="focus-number">01</span><span class="focus-icon">⌘</span><h3>Arquitetura de sistemas</h3><p>Desenho de soluções e evolução de APIs.</p></article>
+            <article class="focus-card"><span class="focus-number">02</span><span class="focus-icon">⟲</span><h3>Sistemas distribuídos</h3><p>Integrações, mensageria e serviços.</p></article>
+            <article class="focus-card"><span class="focus-number">03</span><span class="focus-icon">☁</span><h3>Cloud & infraestrutura</h3><p>Plataformas, containers e operação.</p></article>
+            <article class="focus-card"><span class="focus-number">04</span><span class="focus-icon">◉</span><h3>Confiança em produção</h3><p>Segurança, identidade e observabilidade.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="experiencia" aria-labelledby="experiencia-title">
+        <div class="section-heading section-heading--row reveal">
+          <div><p class="eyebrow"><span>02</span> POR ONDE PASSEI</p><h2 id="experiencia-title">Experiência<span class="accent">.</span></h2></div>
+          <p class="section-aside">Do código à visão de sistema —<br />uma jornada construída em equipe.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="timeline-date">MAI/2025 — ATUAL</div><div class="timeline-marker"><i></i></div><div class="timeline-card"><div class="timeline-title"><div><h3>Poliedro Educação</h3><p>Arquiteto de Software · Especialista .NET</p></div><span class="timeline-index">01 / 05</span></div><ul><li>Definição de soluções de arquitetura e apoio técnico às squads, com foco em qualidade, segurança e escalabilidade.</li><li>Desenho e documentação com diagramas C4 e ERDs; arquitetura de microsserviços, integrações e infraestrutura Azure.</li></ul><div class="tag-row"><span>.NET</span><span>Azure</span><span>AKS</span><span>C4</span><span>Datadog</span><span>Grafana</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">JUL/2024 — MAI/2025</div><div class="timeline-marker"><i></i></div><div class="timeline-card"><div class="timeline-title"><div><h3>Conexia Educação</h3><p>Especialista em Engenharia de Software</p></div><span class="timeline-index">02 / 05</span></div><ul><li>Liderança técnica, gestão de time e elaboração de soluções de arquitetura, com atuação também no desenvolvimento.</li><li>Arquiteturas baseadas em CQRS, Event-Driven e DDD; integrações e evolução de serviços.</li></ul><div class="tag-row"><span>.NET</span><span>CQRS</span><span>DDD</span><span>AWS</span><span>Redis</span><span>Identity</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">JUN/2021 — JUN/2024</div><div class="timeline-marker"><i></i></div><div class="timeline-card"><div class="timeline-title"><div><h3>Compass UOL</h3><p>Engenheiro de Software · Tech Lead / Desenvolvedor Sênior</p></div><span class="timeline-index">03 / 05</span></div><ul><li>Tech Lead no aplicativo da Farmácias Pague Menos, em parceria com o time digital.</li><li>Na Conexia LEX, liderança técnica em integrações com produtos Google e educacionais, internacionalização, migração de serviços e reestruturação de APIs.</li></ul><div class="tag-row"><span>.NET</span><span>AWS</span><span>GCP</span><span>Microsserviços</span><span>Docker</span><span>Kubernetes</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">ABR/2021 — JUN/2021</div><div class="timeline-marker"><i></i></div><div class="timeline-card"><div class="timeline-title"><div><h3>Indra</h3><p>Engenheiro de Software</p></div><span class="timeline-index">04 / 05</span></div><ul><li>Atuação no tratamento de vulnerabilidades em sistemas web.</li><li>Desenvolvimento com .NET Framework 4.5, Oracle PL/SQL, Angular 7, MVC e TFS.</li></ul><div class="tag-row"><span>.NET Framework</span><span>Oracle PL/SQL</span><span>Angular 7</span><span>Segurança</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-date">MAI/2018 — ABR/2021</div><div class="timeline-marker"><i></i></div><div class="timeline-card"><div class="timeline-title"><div><h3>Farmácias Pague Menos</h3><p>Desenvolvedor C# .NET · progressão de estágio a desenvolvimento</p></div><span class="timeline-index">05 / 05</span></div><ul><li>Desenvolvimento em C# .NET e automação de processos de negócio.</li><li>Atuação com IBM BPM, Pentaho, Dapper, Docker, Kubernetes, SQL Server, PostgreSQL e DB2.</li></ul><div class="tag-row"><span>C#</span><span>.NET Core</span><span>IBM BPM</span><span>Pentaho</span><span>Python</span></div></div></article>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="stack" aria-labelledby="stack-title">
+        <div class="section-heading reveal"><p class="eyebrow"><span>03</span> FERRAMENTAS DO OFÍCIO</p><h2 id="stack-title">Tech stack<span class="accent">.</span></h2><p class="section-intro">Tecnologias que fazem parte do meu mapa de trabalho — e que continuam evoluindo.</p></div>
+        <div class="stack-grid">
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">01</span><h3>Backend & .NET</h3><span class="stack-glyph">{ }</span></div><div class="technology-list"><span class="technology">C#</span><span class="technology">.NET</span><span class="technology">Entity Framework</span><span class="technology">Dapper</span><span class="technology">Hangfire</span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">02</span><h3>Arquitetura</h3><span class="stack-glyph">⌘</span></div><div class="technology-list"><span class="technology">MS <b>Microsserviços</b></span><span class="technology">CQRS</span><span class="technology">EV <b>Event-Driven</b></span><span class="technology">DDD</span><span class="technology">SOLID</span><span class="technology">C4 <b>Diagramas C4</b></span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">03</span><h3>Cloud & plataforma</h3><span class="stack-glyph">☁</span></div><div class="technology-list"><span class="technology">Microsoft Azure</span><span class="technology">AWS</span><span class="technology">Docker</span><span class="technology">Kubernetes / AKS</span><span class="technology">Azure DevOps</span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">04</span><h3>Identity & segurança</h3><span class="stack-glyph">◈</span></div><div class="technology-list"><span class="technology">OAuth2</span><span class="technology">OIDC</span><span class="technology">SAML2</span><span class="technology">JWT</span><span class="technology">IS <b>Identity Server</b></span><span class="technology">K <b>Keycloak</b></span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">05</span><h3>Dados</h3><span class="stack-glyph">▤</span></div><div class="technology-list"><span class="technology">PostgreSQL</span><span class="technology">SQL Server</span><span class="technology">MongoDB</span><span class="technology">Redis</span><span class="technology">MariaDB</span><span class="technology">DB2</span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">06</span><h3>Integração & mensagens</h3><span class="stack-glyph">⟲</span></div><div class="technology-list"><span class="technology">REST <b>RESTful APIs</b></span><span class="technology">MQTT</span><span class="technology">AWS SQS</span><span class="technology">SNS</span><span class="technology">EventBridge</span><span class="technology">API Gateway</span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">07</span><h3>Observabilidade</h3><span class="stack-glyph">⌁</span></div><div class="technology-list"><span class="technology">D <b>Datadog</b></span><span class="technology">G <b>Grafana</b></span><span class="technology">E <b>Elasticsearch</b></span><span class="technology">AI <b>Application Insights</b></span></div></article>
+          <article class="stack-card reveal"><div class="stack-heading"><span class="stack-index">08</span><h3>Web & práticas</h3><span class="stack-glyph">◫</span></div><div class="technology-list"><span class="technology">A <b>Angular 7</b></span><span class="technology">MVC</span><span class="technology">Python</span><span class="technology">Scrum</span><span class="technology">TL <b>Liderança técnica</b></span></div></article>
+        </div>
+        <p class="stack-note"><span aria-hidden="true">✳</span> Stack compilada do currículo. A experiência também inclui Azure Blob Storage, App Services, Application Insights, AKS, AWS Lambda, S3, Parameter Store, GCP IAM, MariaDB, DB2, Oracle PL/SQL, IBM BPM e Pentaho.</p>
+      </section>
+
+      <section class="content-section section-shell" id="projetos" aria-labelledby="projetos-title">
+        <div class="section-heading section-heading--row reveal"><div><p class="eyebrow"><span>04</span> CÓDIGO, IDEIAS & EXPERIMENTOS</p><h2 id="projetos-title">Projetos em destaque<span class="accent">.</span></h2></div><a class="text-link" href="https://github.com/edulima2412?tab=repositories" target="_blank" rel="noopener noreferrer">Explorar repositórios <span aria-hidden="true">↗</span></a></div>
+        <div class="project-grid">
+          <article class="project-card reveal"><a class="project-image" href="https://github.com/edulima2412/my-money-app" target="_blank" rel="noopener noreferrer" aria-label="Ver o repositório My Money no GitHub"><img src="./assets/img/mymoney.png" alt="Captura de tela do painel My Money com ciclos de pagamentos e resumo de créditos e débitos" loading="lazy" /><span class="project-open" aria-hidden="true">↗</span></a><div class="project-body"><div class="project-meta"><span>APP FINANCEIRO</span><span class="project-number">01 / 03</span></div><h3>My Money</h3><p>Painel de ciclos de pagamento com visão de créditos, débitos e valores consolidados.</p><div class="project-footer"><div class="tag-row"><span>JavaScript</span><span>Finanças</span></div><a class="project-link" href="https://github.com/edulima2412/my-money-app" target="_blank" rel="noopener noreferrer">Repositório <span aria-hidden="true">↗</span></a></div></div></article>
+          <article class="project-card reveal"><a class="project-image project-image--proffy" href="https://github.com/edulima2412/proffy-react" target="_blank" rel="noopener noreferrer" aria-label="Ver o repositório Proffy no GitHub"><img src="./assets/img/profy.png" alt="Tela de apresentação do Proffy, uma plataforma de estudos online" loading="lazy" /><span class="project-open" aria-hidden="true">↗</span></a><div class="project-body"><div class="project-meta"><span>EDTECH</span><span class="project-number">02 / 03</span></div><h3>Proffy</h3><p>Plataforma de estudos online, apresentada no projeto como conexão entre quem ensina e quem aprende.</p><div class="project-footer"><div class="tag-row"><span>TypeScript</span><span>React</span></div><a class="project-link" href="https://github.com/edulima2412/proffy-react" target="_blank" rel="noopener noreferrer">Repositório <span aria-hidden="true">↗</span></a></div></div></article>
+          <article class="project-card reveal"><a class="project-image project-image--moveit" href="https://github.com/edulima2412/nlw4-moveit" target="_blank" rel="noopener noreferrer" aria-label="Ver o repositório Move.it no GitHub"><img src="./assets/img/moveit.jpg" alt="Interface do Move.it com temporizador e desafio de foco" loading="lazy" /><span class="project-open" aria-hidden="true">↗</span></a><div class="project-body"><div class="project-meta"><span>FOCO & BEM-ESTAR</span><span class="project-number">03 / 03</span></div><h3>Move.it</h3><p>Experiência de foco com temporizador e desafios, conforme a interface incluída no portfólio.</p><div class="project-footer"><div class="tag-row"><span>TypeScript</span><span>Move.it</span></div><a class="project-link" href="https://github.com/edulima2412/nlw4-moveit" target="_blank" rel="noopener noreferrer">Repositório <span aria-hidden="true">↗</span></a></div></div></article>
+        </div>
+        <p class="project-footnote">Destaques selecionados entre as imagens e repositórios públicos já presentes no portfólio. Não foram adicionados projetos profissionais sem links públicos confirmados.</p>
+      </section>
+
+      <section class="github-section section-shell" id="github" aria-labelledby="github-title">
+        <div class="github-intro reveal"><p class="eyebrow"><span>05</span> CÓDIGO ABERTO, SEM FUMAÇA</p><h2 id="github-title">GitHub<br /><span class="muted-heading">em números<span class="accent">.</span></span></h2><p>Um retrato direto dos dados públicos do perfil — consultados na API oficial do GitHub, sem cartões de estatísticas de terceiros.</p><a class="button button-outline" href="https://github.com/edulima2412" target="_blank" rel="noopener noreferrer">Abrir meu perfil <span aria-hidden="true">↗</span></a></div>
+        <div class="github-dashboard reveal">
+          <div class="dashboard-top"><span><i class="dashboard-led"></i> github / profile.json</span><span id="github-status" role="status" aria-live="polite">CONECTANDO À API…</span></div>
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-label">REPOSITÓRIOS PÚBLICOS</span><strong id="stat-repos">—</strong><span class="stat-foot">código aberto</span></article>
+            <article class="stat-card stat-card--purple"><span class="stat-label">SEGUIDORES</span><strong id="stat-followers">—</strong><span class="stat-foot">na comunidade</span></article>
+            <article class="stat-card stat-card--green"><span class="stat-label">ESTRELAS PÚBLICAS</span><strong id="stat-stars">—</strong><span class="stat-foot">nos repositórios</span></article>
+          </div>
+          <div class="github-lower">
+            <div class="language-panel"><div class="subpanel-heading"><span>LINGUAGENS · Nº DE REPOSITÓRIOS</span><span class="subpanel-spark">⌁</span></div><div id="language-list" class="language-list"><span class="loading-line">Buscando dados públicos…</span></div></div>
+            <div class="activity-panel"><div class="subpanel-heading"><span>ATIVIDADE RECENTE</span><span class="live-pill">LIVE</span></div><div class="activity-value"><strong id="stat-commits">—</strong><span>commits em eventos públicos recentes</span></div><a href="https://github.com/edulima2412?tab=overview" target="_blank" rel="noopener noreferrer">Ver perfil e gráfico de contribuições <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <p class="github-footnote">Dados da API REST do GitHub. A atividade recente considera eventos públicos disponíveis; o gráfico completo de contribuições fica no perfil.</p>
+        </div>
+      </section>
+
+      <section class="content-section credentials-section section-shell" id="formacao" aria-labelledby="formacao-title">
+        <div class="section-heading reveal"><p class="eyebrow"><span>06</span> APRENDER É PARTE DO TRABALHO</p><h2 id="formacao-title">Formação & certificações<span class="accent">.</span></h2></div>
+        <div class="credentials-grid reveal"><article class="education-card"><span class="education-icon">⌂</span><div><p class="eyebrow">FORMAÇÃO</p><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>FAC — Faculdades Cearenses · 2017–2019</p><p>Inglês e Literaturas de Língua Inglesa · Uptime · mar/2022–nov/2022</p></div></article><div class="certification-card"><p class="eyebrow">CERTIFICAÇÕES & IDIOMAS DO CV</p><ul class="certification-list"><li>Scrum Fundamentals Certified (SFC)</li><li>Scrum Foundation Professional Certificate (SFPC)</li><li>AWS Partner: Sales Accreditation (Business)</li><li>Português: nativo · Inglês: intermediário (em desenvolvimento)</li></ul></div></div>
+      </section>
+
+      <section class="contact-section section-shell" id="contato" aria-labelledby="contato-title">
+        <div class="contact-orbit" aria-hidden="true"></div><div class="contact-content reveal"><p class="eyebrow"><span>07</span> O PRÓXIMO PASSO PODE SER UMA CONVERSA</p><h2 id="contato-title">Tem uma ideia<br />dando <span class="accent">voltas?</span></h2><p>Vamos falar sobre arquitetura, produtos, código — ou qualquer tecnologia que tenha despertado a curiosidade.</p><a class="button button-primary contact-cta" href="mailto:edulima2412@gmail.com">Me manda um e-mail <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="https://github.com/edulima2412" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/edulima2412" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="mailto:edulima2412@gmail.com">edulima2412@gmail.com <span aria-hidden="true">↗</span></a><a href="./CV-Eduardo-Rocha.pdf" target="_blank" rel="noopener noreferrer">Baixar CV PDF <span aria-hidden="true">↗</span></a></div></div>
       </section>
     </main>
-    <!-- Rodapé dentro do Main -->
-    <footer>
-      <p>
-        Desenvolvido por <strong>Eduardo Lima</strong> &copy;
-        <span id="year"></span> - Todos os direitos reservados.
-      </p>
-    </footer>
+
+    <footer class="site-footer"><a class="footer-brand" href="#inicio">er<span>.</span></a><p>Feito com curiosidade, café e algumas boas abstrações.</p><span>© <span id="year"></span> Eduardo Rocha</span></footer>
   </body>
-
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const links = document.querySelectorAll("nav ul li a");
-      links.forEach((link) => {
-        link.addEventListener("click", (e) => {
-          e.preventDefault();
-          document.querySelector(link.getAttribute("href")).scrollIntoView({
-            behavior: "smooth",
-          });
-        });
-      });
-
-      // Inserir ano atual no rodapé
-      document.getElementById("year").textContent = new Date().getFullYear();
-    });
-
-    document.addEventListener("DOMContentLoaded", () => {
-      const birthYear = 1989;
-      const startYear = 2018;
-
-      // Calcular idade atual
-      const currentYear = new Date().getFullYear();
-      const age = currentYear - birthYear;
-
-      // Calcular tempo de experiência
-      const experienceYears = currentYear - startYear;
-
-      // Atualizar a bio
-      const bioText = `
-    Olá, eu sou o <span class="name">Eduardo</span>! Tenho ${age} anos e sou apaixonado por programação desde <span class="year">2018</span>. 💻
-    Minha experiência começou com backend, especialmente com <span class="tech">.NET</span>, e atualmente venho aprimorando meus conhecimentos na area de arquitetura de software. 🚀
-    Moro com minha esposa e tenho dois gatos, o Chip 😺 e a Lua 🐱, que são uma parte muito importante da minha vida.
-    Sou <span class="faith">cristão</span> e vivo minha fé com alegria 🙏. Além disso, pratico esportes como <span class="fitness">corrida</span> 🏃‍♂️ e <span class="fitness">crossfit</span> 🏋️‍♂️, que me ajudam a manter o equilíbrio entre mente e corpo.
-    Sou fã de jogos digitais, especialmente MMO, MMORPG e MOBA 🎮. Quando não estou jogando, estou ouvindo música – adoro <span class="music">Pop</span>, <span class="music">Eletrônica</span> e <span class="music">Gospel</span> 🎵.
-    Nascido e criado em Fortaleza-CE 🌅, onde o calor e as boas vibrações sempre estão presentes!
-  `;
-
-      document.querySelector("#bio-text").innerHTML = bioText;
-    });
-  </script>
 </html>

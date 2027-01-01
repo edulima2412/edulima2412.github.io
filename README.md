@@ -1,51 +1,38 @@
-# Portfólio Pessoal ⚡️ 
+# Eduardo Rocha — portfólio pessoal
 
-[![Maintenance](https://img.shields.io/badge/maintained-yes-green.svg)](https://github.com/edulima2412/portfolio/commits/master)
-[![Website shields.io](https://img.shields.io/badge/website-up-yellow)](https://edulima2412.github.io/)
-[![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org)
+Portfólio pessoal estático de Eduardo Rocha, publicado em [edulima2412.github.io](https://edulima2412.github.io/).
 
-### Website Preview
-![Image](https://github.com/user-attachments/assets/2f1efd81-4ea3-402a-9829-902bfa3e235c)
+## Tecnologias
 
-:star: Se puder me dar estrela no GitHub — Ajuda!
+- HTML5, CSS3 e JavaScript nativo.
+- Sem gerenciador de pacotes, etapa de build ou dependências JavaScript.
+- Google Fonts para tipografia; a página mantém fontes de sistema como fallback.
+- API REST pública do GitHub para estatísticas e linguagens, com conteúdo alternativo caso a API não responda.
 
-## Características 📋
-⚡️ Válido HTML5 & CSS3
-⚡️ Fácil de modificar
+## Executar localmente
 
-## Instalação e Implantação 📦
-- Clone o repositório e modifique o conteúdo do index.html
-- Adicione ou remova imagens de assets/img/ diretório de acordo com o requisito.
-- Atualize as informações da pasta de projetos de acordo com sua necessidade
-- Use páginas do Github para criar seu próprio site.
-- Para implantar seu site, primeiro você precisa criar o repositório do Github com o nome <your-github-username>.github.io e coloacar o código gerado para a branch master.
+Abra `index.html` no navegador ou sirva a pasta com qualquer servidor HTTP estático. Não é necessário instalar dependências.
 
-## Seções 📚
-✔️ Bio\
-✔️ Experiência\
-✔️ Habilidades\
-✔️ Educação\
-✔️ Contato
+## Publicar no GitHub Pages
 
-## Ferramentas utilizadas 🛠️
-* [<b>GitHub Pages</b>](https://create-react-app.dev/docs/deployment/#github-pages) - To host my static website (HTML, CSS, JS).
+O repositório é um site de usuário (`edulima2412.github.io`) e pode ser servido diretamente da raiz da branch padrão, sem build. Faça commit e push das alterações para a branch configurada em **Settings → Pages**. Se a publicação usar uma branch específica, mantenha essa branch selecionada na configuração do Pages.
 
-## Contribuição 💡
-#### Passo 1
+## Estrutura
 
-- **Opção 1**
-    - 🍴 Fork neste repositório!
+- `index.html` — conteúdo, metadados SEO/Open Graph e estrutura semântica.
+- `assets/css/style.css` — identidade visual, estados responsivos e animações acessíveis.
+- `assets/js/main.js` — menu mobile, navegação por seção e painel da API do GitHub.
+- `assets/img/` — fotografia, ícones e capturas dos projetos existentes.
+- `CV-Eduardo-Rocha.pdf` — currículo usado como referência e disponível para download no site.
 
-- **Opção 2**
-    - 👯 Clone este repositório para sua máquina local.
+## Projetos em destaque
 
-#### Passo 2
+- [My Money](https://github.com/edulima2412/my-money-app)
+- [Proffy](https://github.com/edulima2412/proffy-react)
+- [Move.it](https://github.com/edulima2412/nlw4-moveit)
 
-- **Construa seu código** 🔨🔨🔨
+Os links foram conferidos nos repositórios públicos do perfil. Os dados do painel do GitHub dependem da disponibilidade e do limite de requisições da API; o site continua navegável se o serviço estiver indisponível.
 
-#### Passo 3
+## Licença
 
-- 🔃 Crie um novo pull request.
-
-## Licença 📃
-Este projeto é licenciado sob a Licença do MIT - consulte o arquivo [LICENSE.md](./LICENSE) para obter detalhes.
+MIT. Consulte [LICENSE](./LICENSE).
